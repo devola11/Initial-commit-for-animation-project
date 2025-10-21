@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: #3b82f6;
+        animation: moveRight 2s ease-in-out infinite alternate;
+      }
+      @keyframes moveRight {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(1180px);
+        }
+      }
+
+      .fade {
+        width: 100px;
+        height: 100px;
+        background: #f43f5e;
+        animation: fadeInOut 3s ease-in-out infinite;
+      }
+      @keyframes fadeInOut {
+        0% {
+          opacity: 0;
+        }
+        50% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+
+      .ball {
+        width: 80px;
+        height: 80px;
+        background: teal;
+        border-radius: 50%;
+        animation: bounce 1s ease-in-out infinite;
+      }
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-50px);
+        }
+      }
+
+      .boxx {
+        width: 120px;
+        height: 120px;
+        background: gold;
+        animation: slideFade 1.5s ease infinite forwards;
+      }
+      @keyframes slideFade {
+        0% {
+          transform: translateX(-100px);
+          opacity: 0;
+        }
+        100% {
+          transform: translateX(0);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+    <br />
+    <br />
+
+    <h5>Opacity in Animation</h5>
+    <div class="fade"></div>
+    <br />
+    <br />
+    <br />
+    <br />
+    <br /><br />
+
+    <div class="ball"></div>
+
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <div class="boxx"></div>
+  </body>
+</html>

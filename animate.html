@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Working wwith Animation</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: lightblue;
+      }
+      nav {
+        height: 8vh;
+        background: #111111;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      nav h5 {
+        color: white;
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+        font-size: 22px;
+      }
+      .ball {
+        width: 200px;
+        height: 200px;
+        background: red;
+        border-radius: 50%;
+        position: relative;
+        top: 20px;
+        left: 23px;
+        animation: ballMove 5s linear infinite;
+      }
+      @keyframes ballMove {
+        0% {
+          left: 0;
+          top: 0;
+          background: rgb(8, 130, 190);
+        }
+        25% {
+          background: rgb(231, 231, 49);
+          left: 815px;
+          top: 0;
+        }
+
+        50% {
+          background: cyan;
+          left: 815px;
+          top: 350px;
+        }
+        75% {
+          left: 0;
+          top: 350px;
+          background: teal;
+        }
+
+        100% {
+          background: yellow;
+          top: 0;
+          left: 0;
+        }
+      }
+      .square {
+        width: 100px;
+        height: 100px;
+        background: red;
+        position: relative;
+        top: 0;
+        left: 448px;
+        animation: squareMove 5s infinite;
+      }
+      @keyframes squareMove {
+        0% {
+          rotate: 0deg;
+          background: blue;
+        }
+
+        25% {
+          rotate: 360deg;
+          background: blue;
+        }
+        25% {
+          rotate: 360deg;
+          animation-duration: 5s;
+          background: turquoise;
+        }
+
+        50% {
+          rotate: 170deg;
+          background: tomato;
+          border-radius: 20px;
+          animation-duration: 7s;
+        }
+        100% {
+          rotate: 45deg;
+          background: black;
+          border-radius: 45px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav><h5>The Moving Ball & the Rotating Square</h5></nav>
+    <div class="ball"></div>
+    <div class="square"></div>
+  </body>
+</html>

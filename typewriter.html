@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #fff;
+        height: 100vh;
+      }
+      .typewriter {
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+        font-size: 1.5rem;
+        white-space: nowrap;
+        overflow: hidden;
+        border-right: 3px solid #111;
+        animation: typing 3s steps(24) infinite;
+        transition: text-shadow 0.4s ease, color 0.4s ease;
+      }
+      .typewriter:hover {
+        text-shadow: 0 0 5px rgb(12, 12, 12), 0 0 10px rgb(9, 10, 10),
+          0 0 20px rgb(10, 185, 185), 0 0 40px rgb(7, 112, 112);
+        color: #fff;
+      }
+      @keyframes typing {
+        0% {
+          width: 0;
+        }
+        100% {
+          width: 24ch;
+        }
+      }
+      @keyframes blink {
+      }
+    </style>
+  </head>
+  <body>
+    <div class="typewriter">Muyideen Olawumi Olamide</div>
+  </body>
+</html>

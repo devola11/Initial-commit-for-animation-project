@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Design with Bubbling Effects</title>
+    <link rel="shortcut icon" href="image/img/bubble.png" type="image/x-icon" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+      }
+      .hero {
+        position: relative;
+        background-image: url(image/img/background.png);
+        width: 100%;
+        height: 100vh;
+        background-position: center;
+        background-position: center;
+        overflow: hidden;
+      }
+      .navbar {
+        display: flex;
+        width: 85%;
+        margin: auto;
+        height: 15%;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .navbar img {
+        width: 100px;
+        cursor: pointer;
+      }
+      button {
+        color: white;
+        background: transparent;
+        border: 1px solid white;
+        border-radius: 20px;
+        padding: 10px 25px;
+        cursor: pointer;
+        outline: none;
+      }
+      .content {
+        position: absolute;
+        color: white;
+        top: 50%;
+        left: 8%;
+      }
+      content h1 {
+        font-size: 80px;
+        line-height: 70px;
+        margin: 10px 0 30px;
+      }
+      .sidebar {
+        width: 50px;
+        height: 100vh;
+        background: linear-gradient(#00545d, #000729);
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .menu {
+        width: 25px;
+        cursor: pointer;
+        margin: 30px auto;
+        display: flex;
+      }
+      .useful-links img,
+      .social-links img {
+        width: 25px;
+        cursor: pointer;
+        margin: 5px auto;
+        display: flex;
+      }
+      .useful-links {
+        position: absolute;
+        bottom: 30px;
+        left: 15px;
+      }
+      .social-links {
+        position: absolute;
+        top: 50%;
+        left: 15px;
+      }
+      .bubbles img {
+        width: 50px;
+        animation: muideen 4s linear infinite;
+      }
+      .bubbles {
+        width: 90%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: absolute;
+        bottom: 0;
+        margin: auto;
+      }
+      @keyframes muideen {
+        0% {
+          transform: translateY(0);
+          opacity: 0;
+        }
+        50% {
+          opacity: 1;
+        }
+        70% {
+          opacity: 1;
+        }
+
+        100% {
+          opacity: 0;
+          transform: translateY(-80vh);
+        }
+      }
+      .bubbles img:nth-child(1) {
+        animation-delay: 3s;
+        width: 25px;
+      }
+      .bubbles img:nth-child(2) {
+        animation-delay: 5s;
+      }
+      .bubbles img:nth-child(4) {
+        animation-delay: 2.5s;
+      }
+      .bubbles img:nth-child(6) {
+        animation-delay: 2.5s;
+        width: 30px;
+      }
+      .bubbles img:nth-child(8) {
+        animation-delay: 5s;
+        width: 35px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <div class="navbar">
+        <img src="image/img/logo.png" alt="Logo" />
+        <button>Sign Up</button>
+      </div>
+      <div class="content">
+        <small>Welcome to our</small>
+        <h1>
+          World's <br />
+          Creative Studio
+        </h1>
+        <button>Take a tour</button>
+      </div>
+      <div class="sidebar">
+        <img src="image/img/menu.png" class="menu" alt="Menu" />
+        <div class="social-links">
+          <img src="image/img/fb.png" alt="Facebook" />
+          <img src="image/img/ig.png" alt="instagram" />
+          <img src="image/img/tw.png" alt="twitter" />
+        </div>
+        <div class="useful-links">
+          <img src="image/img/share.png" alt="Share" />
+          <img src="image/img/info.png" alt="Info" />
+        </div>
+      </div>
+      <div class="bubbles">
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+        <img src="image/img/bubble.png" alt="Bubble" />
+      </div>
+    </div>
+  </body>
+</html>

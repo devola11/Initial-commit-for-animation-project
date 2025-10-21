@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: blue;
+      }
+      ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        column-gap: 1rem;
+        margin: 20px auto;
+      }
+      ul li {
+        list-style: none;
+      }
+      ul a {
+        text-decoration: none;
+        font-size: 1rem;
+        position: relative;
+        color: white;
+      }
+      ul a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        background: #ffff00;
+        height: 2px;
+        transition: width 0.3s ease;
+      }
+      ul a:hover {
+        color: #ffff00;
+      }
+      ul a:hover::after {
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Team</a></li>
+      </ul>
+    </nav>
+
+    <!-- <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Team</a>
+      <a href="#">Service</a>
+    </nav> -->
+  </body>
+</html>

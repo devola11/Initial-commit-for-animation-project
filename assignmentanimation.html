@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Hero Animation</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: #e8ecf1;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+
+      .container {
+        text-align: left;
+      }
+
+      .greeting {
+        font-size: 20px;
+        color: #5a6c7d;
+        margin-bottom: 10px;
+      }
+
+      .name {
+        font-size: 56px;
+        font-weight: 700;
+        color: #1a2332;
+        margin-bottom: 5px;
+      }
+
+      .title-container {
+        display: flex;
+        align-items: center;
+        height: 40px;
+        margin-bottom: 5px;
+      }
+
+      .title-text {
+        font-size: 28px;
+        color: #5b7cff;
+        height: 40px;
+        overflow: hidden;
+        line-height: 40px;
+      }
+
+      .title-text span {
+        display: block;
+        animation: slide 12s infinite;
+      }
+
+      @keyframes slide {
+        0% {
+          transform: translateY(0);
+        }
+        16.66% {
+          transform: translateY(-100%);
+        }
+        33.33% {
+          transform: translateY(-200%);
+        }
+        50% {
+          transform: translateY(-300%);
+        }
+        66.66% {
+          transform: translateY(-400%);
+        }
+        83.33% {
+          transform: translateY(-500%);
+        }
+        100% {
+          transform: translateY(-600%);
+        }
+      }
+
+      .location {
+        font-size: 18px;
+        color: #7a8a9c;
+        margin-bottom: 30px;
+      }
+
+      .hire-btn {
+        background: #5b7cff;
+        color: white;
+        padding: 15px 35px;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .hire-btn:hover {
+        background: #4a6ae6;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(91, 124, 255, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <p class="greeting">Hello,</p>
+      <h1 class="name">I'm Muyideen</h1>
+
+      <div class="title-container">
+        <div class="title-text">
+          <span>UI/UX Designer</span>
+          <span>Software Engineer</span>
+          <span>Website Developer</span>
+          <span>Graphics Designer</span>
+          <span>Coding Instructor</span>
+          <span>App Developer</span>
+        </div>
+      </div>
+
+      <p class="location">Nigeria</p>
+      <button class="hire-btn">Hire Me</button>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation Typewriter</title>
+    <style>
+      *,
+      *::after,
+      *::before {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: "Courier New", Courier, monospace;
+        background: linear-gradient(135deg, #b250b2 0%, #f518f5 100%);
+      }
+      .show {
+        color: #fafafa;
+        font-size: 1.5rem;
+        font-family: inherit;
+        font-weight: 500;
+        border-right: 3px solid #111111;
+        overflow: hidden;
+        white-space: nowrap;
+        width: 0;
+        animation: show 3s steps(26) infinite, blinks 0.7s step-end infinite;
+        transition: all 0.3s ease;
+      }
+      .show:hover {
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.2),
+          0 0 14pxrgba (255, 255, 255, 0.6), 0 0 30px rgba(100, 245, 245, 0.1);
+        animation-play-state: paused;
+        color: #00ffff;
+        cursor: pointer;
+      }
+      .show.loop {
+        animation: show 6s steps(26) infinite, blinks 0.7s step-end infinite;
+      }
+      @keyframes show {
+        from {
+          width: 0;
+        }
+
+        to {
+          width: 26ch;
+        }
+      }
+      @keyframes show {
+        0% {
+          width: 0;
+        }
+        30% {
+          width: 26ch;
+        }
+        50% {
+          width: 26ch;
+        }
+
+        80% {
+          width: 0;
+        }
+        100% {
+          width: 0;
+        }
+      }
+
+      @keyframes blinks {
+        0%,
+        50% {
+          border: #fafafa;
+        }
+        51%,
+        100% {
+          border-color: transparent;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="show loop">Welcome to our show room</div>
+  </body>
+</html>

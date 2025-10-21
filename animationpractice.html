@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 120px;
+        height: 120px;
+      }
+      .one {
+        background: yellow;
+        animation: slideRight 2s ease infinite alternate;
+        border-radius: 50%;
+      }
+      @keyframes slideRight {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(1100px);
+        }
+      }
+      .two {
+        background: green;
+        animation: fade 5s ease-in-out infinite;
+      }
+      @keyframes fade {
+        0%,
+        100% {
+          opacity: 0;
+        }
+        50% {
+          opacity: 0.5;
+        }
+      }
+
+      .three {
+        background: purple;
+        border-radius: 50%;
+        animation: bounce 1s ease-in-out infinite;
+      }
+      @keyframes bounce {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-60px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box one"></div>
+      <br />
+      <br />
+      <div class="box two"></div>
+      <br />
+      <br />
+      <br />
+      <br />
+      <div class="box three"></div>
+    </div>
+  </body>
+</html>

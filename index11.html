@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale1.0" />
+    <title>Animation</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: lightblue;
+      }
+      .box {
+        width: 100px;
+        height: 100px;
+        background: tomato;
+        transition: transform 0.5s ease;
+      }
+
+      .box:hover {
+        transform: scale(1.2) rotate(60deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box"></div>
+  </body>
+</html>

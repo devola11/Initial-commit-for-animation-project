@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: block;
+        justify-content: center;
+        align-items: center;
+        background: #808088;
+        height: 100vh;
+      }
+
+      button {
+        background: #22c55e;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 8px;
+        border: none;
+        transition: background 0.4s ease, transform 0.3s ease;
+      }
+
+      button:hover {
+        background: #16a34a;
+        transform: scale(1.1);
+      }
+      .btn {
+        background: #3b82f6;
+        color: white;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .btn:hover {
+        background: darkblue;
+        color: #111111;
+        transform: scale(1.1);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        opacity: 0.5;
+        width: 250px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        transition: box-shadow 0.3s ease, transform 0.3s ease, opacity 0.3s ease;
+      }
+
+      .card:hover {
+        opacity: 1;
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      /* .fade {
+        width: 100px;
+        height: 100px;
+        background: blue;
+        opacity: 0.5;
+        transition: opacity 0.5s ease;
+      }
+
+      .fade:hover {
+        opacity: 1;
+      } */
+
+      .fade {
+        width: 100px;
+        height: 100px;
+        background: #f43f5e;
+        opacity: 0.5; /* half visible */
+        transform: translateY(0); /* start in original position */
+        transition: opacity 0.5s ease, transform 0.5s ease; /* animate both */
+      }
+
+      .fade:hover {
+        opacity: 1; /* fully visible */
+        transform: translateX(-20px); /* move up a bit */
+      }
+
+      .move {
+        width: 100px;
+        height: 100px;
+        background: #3b82f6;
+        transition: transform 0.4s ease;
+      }
+
+      .move:hover {
+        transform: translate(50px, 100px); /* moves right 50px */
+      }
+
+      .scale {
+        width: 100px;
+        height: 100px;
+        background: #22c55e;
+        transition: transform 0.4s ease;
+      }
+
+      .scale:hover {
+        transform: scale(0.8);
+      }
+
+      .rotate {
+        width: 100px;
+        height: 100px;
+        background: #f97316;
+        transition: transform 0.4s ease;
+      }
+
+      .rotate:hover {
+        transform: rotate(45deg);
+      }
+      .skew {
+        width: 100px;
+        height: 100px;
+        background: #e11d48;
+        transition: transform 0.4s ease;
+      }
+
+      .skew:hover {
+        transform: skew(20deg, 10deg);
+      }
+      .tform {
+        width: 100px;
+        height: 100px;
+        background: #3b82f6;
+        border-radius: 4px;
+        transition: transform 0.3s ease;
+      }
+      .tform:hover {
+        transform: translateY(-20px) scale(1.8) rotate(50deg);
+      }
+    </style>
+  </head>
+  <body>
+    <button class="btn">Hover Me</button>
+
+    <hr />
+
+    <div class="card">
+      <h3>My Card</h3>
+      <p>This is a cool card with a hover animation.</p>
+    </div>
+
+    <hr />
+
+    <div class="fade"></div>
+    <br />
+    <br />
+
+    <div class="move"></div>
+    <br />
+    <br />
+
+    <div class="scale"></div>
+
+    <br />
+    <br />
+    <div class="rotate"></div>
+    <br />
+    <br />
+    <div class="skew"></div>
+
+    <br />
+    <br />
+    <div class="tform"></div>
+  </body>
+</html>
