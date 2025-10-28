@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Animation</title>
+    <link rel="shortcut icon" href="image/img/OIP.jpeg" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: #f1fdfb;
+      }
+      .card {
+        width: 260px;
+        background: linear-gradient(180deg, #3bc7b8, #17847a);
+        color: #fff;
+        border-radius: 15px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        cursor: pointer;
+      }
+      .front img {
+        width: 120px;
+        border-radius: 50%;
+        border: 4px solid white;
+        margin-top: 25px;
+      }
+      .front h3 {
+        margin: 10px 0 -5px;
+      }
+      .front p {
+        font-size: 0.9rem;
+        margin-top: 5px;
+        margin-bottom: 15px;
+      }
+      .back {
+        background: white;
+        color: #333;
+        padding: 10px 0 30px;
+        border-top: 3px solid #3bc7b8;
+        display: none;
+      }
+      .back img {
+        width: 120px;
+        border-radius: 50%;
+        border: 4px solid #3bc7b8;
+        margin-bottom: 10px;
+      }
+      .social a {
+        color: white;
+        background: #3bc7b8;
+        border-radius: 50%;
+        display: inline-block;
+        margin-top: 10px;
+      }
+      .card:hover {
+        background: #fff;
+        color: #333;
+        transform: scale(1.05);
+      }
+      .card:hover .front {
+        display: none;
+      }
+      .card:hover .back {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <!-- Front Card -->
+      <div class="front">
+        <img src="image/img/OIP.jpeg" alt="Front image" />
+        <h3>Muyideen Olawumi</h3>
+        <p>Software Developer</p>
+      </div>
+
+      <!-- Back Card -->
+
+      <div class="back">
+        <img src="image/img/user1.jpeg" alt="Back image" />
+        <h3>Muyideen Olawumi</h3>
+        <p>Software Developer</p>
+        <p>State - Osogbo</p>
+
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
